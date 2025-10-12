@@ -1,4 +1,4 @@
-Welcome to the Event Lottery wiki!
+Welcome to the Event Lottery wiki for CMPUT 301, Fall 2025 Project
 
 # Team Members (Name, CCID, GitHub Account):
 * Yong Lee, yongwook, gjftns7220
