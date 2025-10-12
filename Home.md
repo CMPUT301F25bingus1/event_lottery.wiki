@@ -12,9 +12,9 @@ E.g., 1. Meeting Minutes
 * Zoe Prefontaine, zprefont, HumanThePersons
 
 # Meetings
-1. [Meeting Minutes 1](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/Meeting-Minutes-1)
+1. [Meeting Minutes 1](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-1)
 
 # Project Part 2 Deliverables
 * [Product Backlog](https://github.com/orgs/CMPUT301F25bingus1/projects/1)<br>
-* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/User-Interface-Mockups-and-Storyboard-SequencesZ) <br>
-* [Object-Oriented Analysis](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/Object%E2%80%90Oriented-Analysis) <br>
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/2.-User-Interface-Mockups-and-Storyboard-SequencesZ) <br>
+* [Object-Oriented Analysis](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/2.-Object%E2%80%90Oriented-Analysis) <br>
