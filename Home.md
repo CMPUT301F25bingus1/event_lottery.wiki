@@ -1,4 +1,6 @@
-Welcome to the Event Lottery wiki for CMPUT 301, Fall 2025 Project
+Welcome to the Event Lottery wiki for CMPUT 301, Fall 2025 Project.
+Page name conventions should follow _int_ (Project #). (Name). <br>
+E.g., 0. Meeting Minutes 
 
 # Team Members (Name, CCID, GitHub Account):
 * Yong Lee, yongwook, gjftns7220
