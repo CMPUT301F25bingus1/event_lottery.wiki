@@ -21,3 +21,4 @@ E.g., _1. Meeting Minutes 1_<br>
 * [2. Product Backlog](https://github.com/orgs/CMPUT301F25bingus1/projects/1)<br>
 * [2. User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/2.-User-Interface-Mockups-and-Storyboard-Sequences) <br>
 * [2. Object-Oriented Analysis](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/2.-Object%E2%80%90Oriented-Analysis) <br>
+* [2. Work Distribution for Project Part 2.](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/2.-Work-Distribution-for-Project-Part-2.)<br>
