@@ -1,6 +1,6 @@
 Welcome to the Event Lottery wiki for CMPUT 301, Fall 2025 Project. <br>
 Page name conventions should follow _int_ (Project #). (Name). <br>
-E.g., 0. Meeting Minutes 
+E.g., 1. Meeting Minutes 
 
 # Team Members (Name, CCID, GitHub Account):
 * Yong Lee, yongwook, gjftns7220
