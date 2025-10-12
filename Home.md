@@ -1,6 +1,9 @@
-Welcome to the Event Lottery wiki for CMPUT 301, Fall 2025 Project. <br>
-Page name conventions should follow _int_ (Project #). (Name). <br>
-E.g., 1. Meeting Minutes 
+Welcome to the Event Lottery wiki for CMPUT 301, Fall 2025. We are Team bingus1! <br>
+For Project Problem Description, visit [Project Problem Description](https://ualberta-cmput301.github.io/projects/project_problem_descr.html)<br>
+
+# Rules
+Page naming conventions should follow _int_ (Project #). (Name). <br>
+E.g., _1. Meeting Minutes_<br>
 
 # Team Members (Name, CCID, GitHub Account):
 * Yong Lee, yongwook, gjftns7220
