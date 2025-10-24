@@ -21,7 +21,7 @@ Work Contributions for each part of the project should be listed in Work Distrib
 * [1. Meeting Minutes 2](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-2-Oct-14th,-2025)
 * [1. Meeting Minutes 2.1](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-2.1-Oct-15th,-2025)
 * [1. Meeting Minutes 3](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-3-Oct-16th,-2025)
-* [1. Meeting Minutes 3.1](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-3.1-Oct-18th,-2025)
+* [1. Meeting Minutes 4](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-4-Oct-18th%2C-2025)
 
 # Project Part 2 Deliverables
 * [2. Product Backlog](https://github.com/orgs/CMPUT301F25bingus1/projects/1)<br>
