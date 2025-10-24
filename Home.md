@@ -22,9 +22,14 @@ Work Contributions for each part of the project should be listed in Work Distrib
 * [1. Meeting Minutes 2.1](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-2.1-Oct-15th,-2025)
 * [1. Meeting Minutes 3](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-3-Oct-16th,-2025)
 * [1. Meeting Minutes 4](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-4-Oct-18th%2C-2025)
+* [1. Meeting Minutes 5](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/1.-Meeting-Minutes-5-Oct-23th,-2025)
 
 # Project Part 2 Deliverables
 * [2. Product Backlog](https://github.com/orgs/CMPUT301F25bingus1/projects/1)<br>
 * [2. User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/2.-User-Interface-Mockups-and-Storyboard-Sequences) <br>
 * [2. CRC Cards (Object‐Oriented Analysis)](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/2.-CRC-Cards-(Object%E2%80%90Oriented-Analysis)) <br>
 * [2. Work Distribution for Project Part 2](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/2.-Work-Distribution-for-Project-Part-2.)<br>
+
+# Project Part 3 Deliverables
+* [3. Javadoc]
+* [3. UML]
