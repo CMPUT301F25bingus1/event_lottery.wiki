@@ -32,4 +32,4 @@ Work Contributions for each part of the project should be listed in Work Distrib
 
 # Project Part 3 Deliverables
 * [3. Javadoc]
-* [3. UML]
+* [3. UML](https://github.com/CMPUT301F25bingus1/event_lottery/wiki/3.-UML)
